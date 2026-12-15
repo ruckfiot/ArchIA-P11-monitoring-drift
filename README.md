@@ -31,7 +31,7 @@ Le cas d'usage est un **détecteur d'intrusion réseau (IDS)** entraîné sur NS
 
 ## 1. Démarrage rapide
 
-Prérequis : Python 3.11 à 3.13, environ 1 Go de RAM, aucun GPU. Testé depuis un environnement vierge (Linux, Python 3.13).
+Prérequis : Python 3.13 (version testée ; NumPy 2.4 demande au moins Python 3.11), environ 1 Go de RAM, aucun GPU. Instructions testées depuis un clone neuf, dans un environnement virtuel vierge (Linux).
 
 ```bash
 git clone https://github.com/ruckfiot/ArchIA-P11-monitoring-drift.git
