@@ -1,0 +1,497 @@
+{
+  "variantes": [
+    {
+      "variante": "100 arbres, prof. illimit\u00e9e",
+      "n_arbres": 100,
+      "profondeur_max": "illimit\u00e9e",
+      "accuracy_val_pct": 99.9047430045644,
+      "accuracy_test_pct": 77.11142654364798,
+      "lat_p50_ms": 8.167807833331153,
+      "lat_p50_std": 0.05616752717767459,
+      "lat_p95_ms": 9.705643350016162,
+      "lat_p95_std": 0.17627944282241384,
+      "debit_lot1000_req_s": 59513.43009806197,
+      "noeuds": 105622,
+      "taille_Mo": 8.496,
+      "entrainement_s": 2.597086475000026,
+      "gain_latence_p95_pct": 0.0,
+      "perte_accuracy_pts": 0.0
+    },
+    {
+      "variante": "100 arbres, prof. 20",
+      "n_arbres": 100,
+      "profondeur_max": 20,
+      "accuracy_val_pct": 99.88886683865846,
+      "accuracy_test_pct": 77.64815471965933,
+      "lat_p50_ms": 8.426454666685382,
+      "lat_p50_std": 0.09523383643089259,
+      "lat_p95_ms": 10.236845116667345,
+      "lat_p95_std": 0.5117246889056929,
+      "debit_lot1000_req_s": 56877.644810576436,
+      "noeuds": 95622,
+      "taille_Mo": 7.696101,
+      "entrainement_s": 2.5006911590000414,
+      "gain_latence_p95_pct": -5.473122671979258,
+      "perte_accuracy_pts": 0.015876165905936546
+    },
+    {
+      "variante": "100 arbres, prof. 12",
+      "n_arbres": 100,
+      "profondeur_max": 12,
+      "accuracy_val_pct": 99.8293312165112,
+      "accuracy_test_pct": 76.40613910574876,
+      "lat_p50_ms": 8.631591333321845,
+      "lat_p50_std": 0.036971547622187795,
+      "lat_p95_ms": 11.193803316679878,
+      "lat_p95_std": 0.32422192715228765,
+      "debit_lot1000_req_s": 67582.95638923495,
+      "noeuds": 50520,
+      "taille_Mo": 4.087491,
+      "entrainement_s": 2.2794127270000217,
+      "gain_latence_p95_pct": -15.33293479881721,
+      "perte_accuracy_pts": 0.07541178805318793
+    },
+    {
+      "variante": "50 arbres, prof. illimit\u00e9e",
+      "n_arbres": 50,
+      "profondeur_max": "illimit\u00e9e",
+      "accuracy_val_pct": 99.90871204604088,
+      "accuracy_test_pct": 77.02271114265436,
+      "lat_p50_ms": 5.811388833327176,
+      "lat_p50_std": 0.20578974019979207,
+      "lat_p95_ms": 7.918471999979219,
+      "lat_p95_std": 0.4731298245833266,
+      "debit_lot1000_req_s": 86539.99346256816,
+      "noeuds": 52392,
+      "taille_Mo": 4.21685,
+      "entrainement_s": 1.5822201520000476,
+      "gain_latence_p95_pct": 18.413734005937556,
+      "perte_accuracy_pts": -0.003969041476480584
+    },
+    {
+      "variante": "50 arbres, prof. 20",
+      "n_arbres": 50,
+      "profondeur_max": 20,
+      "accuracy_val_pct": 99.8809287557055,
+      "accuracy_test_pct": 77.87881476224273,
+      "lat_p50_ms": 5.711795666674864,
+      "lat_p50_std": 0.09614743249628108,
+      "lat_p95_ms": 7.7764158333176665,
+      "lat_p95_std": 0.3222677944668796,
+      "debit_lot1000_req_s": 100108.30717773217,
+      "noeuds": 48158,
+      "taille_Mo": 3.878181,
+      "entrainement_s": 1.4462190509999573,
+      "gain_latence_p95_pct": 19.87737903737502,
+      "perte_accuracy_pts": 0.023814248858897713
+    },
+    {
+      "variante": "50 arbres, prof. 12",
+      "n_arbres": 50,
+      "profondeur_max": 12,
+      "accuracy_val_pct": 99.81742409208177,
+      "accuracy_test_pct": 77.73243435060326,
+      "lat_p50_ms": 6.214850666661202,
+      "lat_p50_std": 0.42668932244068625,
+      "lat_p95_ms": 8.572087349996119,
+      "lat_p95_std": 0.8416895765195064,
+      "debit_lot1000_req_s": 97898.02178443233,
+      "noeuds": 25292,
+      "taille_Mo": 2.048676,
+      "entrainement_s": 1.2686102929999947,
+      "gain_latence_p95_pct": 11.679349417039475,
+      "perte_accuracy_pts": 0.08731891248262968
+    },
+    {
+      "variante": "20 arbres, prof. illimit\u00e9e",
+      "n_arbres": 20,
+      "profondeur_max": "illimit\u00e9e",
+      "accuracy_val_pct": 99.88886683865846,
+      "accuracy_test_pct": 76.2597586941093,
+      "lat_p50_ms": 4.207022333342063,
+      "lat_p50_std": 0.12136228651249124,
+      "lat_p95_ms": 6.258771983347816,
+      "lat_p95_std": 0.05395182497888959,
+      "debit_lot1000_req_s": 157533.38014047165,
+      "noeuds": 21746,
+      "taille_Mo": 1.75272,
+      "entrainement_s": 0.8048822080000377,
+      "gain_latence_p95_pct": 35.51409465981054,
+      "perte_accuracy_pts": 0.015876165905936546
+    },
+    {
+      "variante": "20 arbres, prof. 20",
+      "n_arbres": 20,
+      "profondeur_max": 20,
+      "accuracy_val_pct": 99.87695971422902,
+      "accuracy_test_pct": 77.08481192334989,
+      "lat_p50_ms": 4.2327221666766945,
+      "lat_p50_std": 0.1553549662439828,
+      "lat_p95_ms": 6.732415483305467,
+      "lat_p95_std": 0.6641782164976783,
+      "debit_lot1000_req_s": 152055.84828823424,
+      "noeuds": 19254,
+      "taille_Mo": 1.553381,
+      "entrainement_s": 0.7336302710000382,
+      "gain_latence_p95_pct": 30.63401115708362,
+      "perte_accuracy_pts": 0.027783290335378297
+    },
+    {
+      "variante": "20 arbres, prof. 12",
+      "n_arbres": 20,
+      "profondeur_max": 12,
+      "accuracy_val_pct": 99.78170271879341,
+      "accuracy_test_pct": 77.07594038325053,
+      "lat_p50_ms": 4.894215166672211,
+      "lat_p50_std": 0.14837604472294047,
+      "lat_p95_ms": 7.955288000003215,
+      "lat_p95_std": 0.7294544373293713,
+      "debit_lot1000_req_s": 123085.39135174575,
+      "noeuds": 10194,
+      "taille_Mo": 0.828491,
+      "entrainement_s": 0.8933565670000121,
+      "gain_latence_p95_pct": 18.03440830133154,
+      "perte_accuracy_pts": 0.12304028577098336
+    },
+    {
+      "variante": "10 arbres, prof. illimit\u00e9e",
+      "n_arbres": 10,
+      "profondeur_max": "illimit\u00e9e",
+      "accuracy_val_pct": 99.86108354832308,
+      "accuracy_test_pct": 75.94925479063164,
+      "lat_p50_ms": 3.951560333329477,
+      "lat_p50_std": 0.41919111556265226,
+      "lat_p95_ms": 6.525255366682356,
+      "lat_p95_std": 0.8629637787844434,
+      "debit_lot1000_req_s": 166375.78633372052,
+      "noeuds": 10942,
+      "taille_Mo": 0.88425,
+      "entrainement_s": 0.6049042790000385,
+      "gain_latence_p95_pct": 32.76844067558397,
+      "perte_accuracy_pts": 0.04365945624131484
+    },
+    {
+      "variante": "10 arbres, prof. 20",
+      "n_arbres": 10,
+      "profondeur_max": 20,
+      "accuracy_val_pct": 99.87299067275252,
+      "accuracy_test_pct": 77.27998580553584,
+      "lat_p50_ms": 3.8316220000069734,
+      "lat_p50_std": 0.1585309664859715,
+      "lat_p95_ms": 6.153501833318841,
+      "lat_p95_std": 0.06411970908389682,
+      "debit_lot1000_req_s": 184164.0636614868,
+      "noeuds": 9456,
+      "taille_Mo": 0.765381,
+      "entrainement_s": 0.5223476109999865,
+      "gain_latence_p95_pct": 36.59872291403955,
+      "perte_accuracy_pts": 0.03175233181187309
+    },
+    {
+      "variante": "10 arbres, prof. 12",
+      "n_arbres": 10,
+      "profondeur_max": 12,
+      "accuracy_val_pct": 99.77376463584045,
+      "accuracy_test_pct": 77.81227821149753,
+      "lat_p50_ms": 3.6582403333322113,
+      "lat_p50_std": 0.07275079134333348,
+      "lat_p95_ms": 6.020904466663521,
+      "lat_p95_std": 0.10685288018341897,
+      "debit_lot1000_req_s": 132869.68898270684,
+      "noeuds": 5156,
+      "taille_Mo": 0.421336,
+      "entrainement_s": 0.5134345499999995,
+      "gain_latence_p95_pct": 37.96491124255566,
+      "perte_accuracy_pts": 0.13097836872394453
+    }
+  ],
+  "variante_retenue": "20 arbres, prof. illimit\u00e9e",
+  "comparaison": {
+    "baseline": {
+      "accuracy_val_pct": "99.9047430045644",
+      "accuracy_test_pct": "77.11142654364798",
+      "lat_p50_ms": "8.167807833331153",
+      "lat_p95_ms": "9.705643350016162",
+      "debit_lot1000_req_s": "59513.43009806197",
+      "noeuds": "105622.0",
+      "taille_Mo": "8.496",
+      "entrainement_s": "2.597086475000026"
+    },
+    "optimis\u00e9e": {
+      "accuracy_val_pct": "99.88886683865846",
+      "accuracy_test_pct": "76.2597586941093",
+      "lat_p50_ms": "4.207022333342063",
+      "lat_p95_ms": "6.258771983347816",
+      "debit_lot1000_req_s": "157533.38014047165",
+      "noeuds": "21746.0",
+      "taille_Mo": "1.75272",
+      "entrainement_s": "0.8048822080000377"
+    },
+    "\u00e9volution": {
+      "accuracy_val_pct": "-0.0 %",
+      "accuracy_test_pct": "-1.1 %",
+      "lat_p50_ms": "-48.5 %",
+      "lat_p95_ms": "-35.5 %",
+      "debit_lot1000_req_s": "+164.7 %",
+      "noeuds": "-79.4 %",
+      "taille_Mo": "-79.4 %",
+      "entrainement_s": "-69.0 %"
+    }
+  },
+  "verif_monitoring": [
+    {
+      "mod\u00e8le": "baseline",
+      "sc\u00e9nario": "S0_sans_derive",
+      "graine": 1,
+      "alerte \u00e0 la requ\u00eate": NaN,
+      "d\u00e9lai apr\u00e8s d\u00e9but de d\u00e9rive": NaN
+    },
+    {
+      "mod\u00e8le": "baseline",
+      "sc\u00e9nario": "S0_sans_derive",
+      "graine": 2,
+      "alerte \u00e0 la requ\u00eate": NaN,
+      "d\u00e9lai apr\u00e8s d\u00e9but de d\u00e9rive": NaN
+    },
+    {
+      "mod\u00e8le": "baseline",
+      "sc\u00e9nario": "S0_sans_derive",
+      "graine": 3,
+      "alerte \u00e0 la requ\u00eate": NaN,
+      "d\u00e9lai apr\u00e8s d\u00e9but de d\u00e9rive": NaN
+    },
+    {
+      "mod\u00e8le": "baseline",
+      "sc\u00e9nario": "S3_derive_naturelle",
+      "graine": 1,
+      "alerte \u00e0 la requ\u00eate": 6400.0,
+      "d\u00e9lai apr\u00e8s d\u00e9but de d\u00e9rive": 1400.0
+    },
+    {
+      "mod\u00e8le": "baseline",
+      "sc\u00e9nario": "S3_derive_naturelle",
+      "graine": 2,
+      "alerte \u00e0 la requ\u00eate": 6000.0,
+      "d\u00e9lai apr\u00e8s d\u00e9but de d\u00e9rive": 1000.0
+    },
+    {
+      "mod\u00e8le": "baseline",
+      "sc\u00e9nario": "S3_derive_naturelle",
+      "graine": 3,
+      "alerte \u00e0 la requ\u00eate": 6200.0,
+      "d\u00e9lai apr\u00e8s d\u00e9but de d\u00e9rive": 1200.0
+    },
+    {
+      "mod\u00e8le": "optimis\u00e9e",
+      "sc\u00e9nario": "S0_sans_derive",
+      "graine": 1,
+      "alerte \u00e0 la requ\u00eate": NaN,
+      "d\u00e9lai apr\u00e8s d\u00e9but de d\u00e9rive": NaN
+    },
+    {
+      "mod\u00e8le": "optimis\u00e9e",
+      "sc\u00e9nario": "S0_sans_derive",
+      "graine": 2,
+      "alerte \u00e0 la requ\u00eate": NaN,
+      "d\u00e9lai apr\u00e8s d\u00e9but de d\u00e9rive": NaN
+    },
+    {
+      "mod\u00e8le": "optimis\u00e9e",
+      "sc\u00e9nario": "S0_sans_derive",
+      "graine": 3,
+      "alerte \u00e0 la requ\u00eate": NaN,
+      "d\u00e9lai apr\u00e8s d\u00e9but de d\u00e9rive": NaN
+    },
+    {
+      "mod\u00e8le": "optimis\u00e9e",
+      "sc\u00e9nario": "S3_derive_naturelle",
+      "graine": 1,
+      "alerte \u00e0 la requ\u00eate": 6400.0,
+      "d\u00e9lai apr\u00e8s d\u00e9but de d\u00e9rive": 1400.0
+    },
+    {
+      "mod\u00e8le": "optimis\u00e9e",
+      "sc\u00e9nario": "S3_derive_naturelle",
+      "graine": 2,
+      "alerte \u00e0 la requ\u00eate": 6000.0,
+      "d\u00e9lai apr\u00e8s d\u00e9but de d\u00e9rive": 1000.0
+    },
+    {
+      "mod\u00e8le": "optimis\u00e9e",
+      "sc\u00e9nario": "S3_derive_naturelle",
+      "graine": 3,
+      "alerte \u00e0 la requ\u00eate": 6200.0,
+      "d\u00e9lai apr\u00e8s d\u00e9but de d\u00e9rive": 1200.0
+    }
+  ],
+  "verif_detection_variantes": [
+    {
+      "variante": "10 arbres, prof. 20",
+      "lat_p95_ms": 6.153501833318841,
+      "taille_Mo": 0.765381,
+      "alertes S3 (req.)": [
+        1600,
+        1000,
+        1600,
+        600,
+        1200
+      ],
+      "accuracy < 95 % \u00e0 (req.)": [
+        1500,
+        1500,
+        1500,
+        2000,
+        1500
+      ],
+      "alerte \u00e0 temps": 3,
+      "d\u00e9tection OK": false
+    },
+    {
+      "variante": "20 arbres, prof. illimit\u00e9e",
+      "lat_p95_ms": 6.258771983347816,
+      "taille_Mo": 1.75272,
+      "alertes S3 (req.)": [
+        1400,
+        1000,
+        1200,
+        800,
+        1200
+      ],
+      "accuracy < 95 % \u00e0 (req.)": [
+        1500,
+        1500,
+        1500,
+        1500,
+        1500
+      ],
+      "alerte \u00e0 temps": 5,
+      "d\u00e9tection OK": true
+    },
+    {
+      "variante": "10 arbres, prof. illimit\u00e9e",
+      "lat_p95_ms": 6.525255366682356,
+      "taille_Mo": 0.88425,
+      "alertes S3 (req.)": [
+        1600,
+        1200,
+        1200,
+        1400,
+        1200
+      ],
+      "accuracy < 95 % \u00e0 (req.)": [
+        1500,
+        1500,
+        1500,
+        1500,
+        1500
+      ],
+      "alerte \u00e0 temps": 4,
+      "d\u00e9tection OK": false
+    },
+    {
+      "variante": "20 arbres, prof. 20",
+      "lat_p95_ms": 6.732415483305467,
+      "taille_Mo": 1.553381,
+      "alertes S3 (req.)": [
+        1400,
+        1000,
+        1200,
+        1400,
+        1200
+      ],
+      "accuracy < 95 % \u00e0 (req.)": [
+        1500,
+        1500,
+        1500,
+        1500,
+        1500
+      ],
+      "alerte \u00e0 temps": 5,
+      "d\u00e9tection OK": true
+    },
+    {
+      "variante": "50 arbres, prof. 20",
+      "lat_p95_ms": 7.7764158333176665,
+      "taille_Mo": 3.878181,
+      "alertes S3 (req.)": [
+        1400,
+        1000,
+        1200,
+        1200,
+        1200
+      ],
+      "accuracy < 95 % \u00e0 (req.)": [
+        1500,
+        1500,
+        1500,
+        1500,
+        1500
+      ],
+      "alerte \u00e0 temps": 5,
+      "d\u00e9tection OK": true
+    },
+    {
+      "variante": "50 arbres, prof. illimit\u00e9e",
+      "lat_p95_ms": 7.918471999979219,
+      "taille_Mo": 4.21685,
+      "alertes S3 (req.)": [
+        1400,
+        1000,
+        1200,
+        1200,
+        1000
+      ],
+      "accuracy < 95 % \u00e0 (req.)": [
+        1500,
+        1500,
+        1500,
+        1500,
+        1500
+      ],
+      "alerte \u00e0 temps": 5,
+      "d\u00e9tection OK": true
+    },
+    {
+      "variante": "50 arbres, prof. 12",
+      "lat_p95_ms": 8.572087349996119,
+      "taille_Mo": 2.048676,
+      "alertes S3 (req.)": [
+        1600,
+        1000,
+        1600,
+        1400,
+        1200
+      ],
+      "accuracy < 95 % \u00e0 (req.)": [
+        1500,
+        1500,
+        1500,
+        1500,
+        1500
+      ],
+      "alerte \u00e0 temps": 3,
+      "d\u00e9tection OK": false
+    },
+    {
+      "variante": "100 arbres, prof. illimit\u00e9e",
+      "lat_p95_ms": 9.705643350016162,
+      "taille_Mo": 8.496,
+      "alertes S3 (req.)": [
+        1400,
+        1000,
+        1200,
+        1200,
+        1000
+      ],
+      "accuracy < 95 % \u00e0 (req.)": [
+        1500,
+        1500,
+        1500,
+        1500,
+        1500
+      ],
+      "alerte \u00e0 temps": 5,
+      "d\u00e9tection OK": true
+    }
+  ]
+}

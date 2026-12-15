@@ -1,0 +1,8 @@
+{
+  "name": "baseline",
+  "description": "Random Forest de référence : 100 arbres, profondeur illimitée",
+  "n_estimators": 100,
+  "max_depth": null,
+  "seed": 42,
+  "validation_size": 0.2
+}

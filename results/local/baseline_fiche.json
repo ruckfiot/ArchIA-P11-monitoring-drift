@@ -1,0 +1,21 @@
+{
+  "config": {
+    "name": "baseline",
+    "description": "Random Forest de référence : 100 arbres, profondeur illimitée",
+    "n_estimators": 100,
+    "max_depth": null,
+    "seed": 42,
+    "validation_size": 0.2
+  },
+  "entrainement_s": 1.909,
+  "n_arbres": 100,
+  "profondeur_max_reglee": null,
+  "profondeur_max_observee": 43,
+  "noeuds": 105622,
+  "features_apres_encodage": 121,
+  "comparaisons_par_prediction": 1043.8,
+  "taille_serialisee_Mo": 8.496,
+  "format": "pickle/joblib scikit-learn ; seuils float64, entrées float32",
+  "accuracy_val_pct": 99.905,
+  "accuracy_test_pct": 77.111
+}

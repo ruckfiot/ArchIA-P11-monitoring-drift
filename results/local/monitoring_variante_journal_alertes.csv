@@ -1,0 +1,44 @@
+requete,niveau,gravite,regle,evenement,scenario,graine
+8500,SYSTÈME,CRITIQUE,taux d'erreurs > 1 %,ALERTE,S0,3
+11000,SYSTÈME,CRITIQUE,taux d'erreurs > 1 %,retour à la normale,S0,3
+6500,DONNÉES,AVERTISSEMENT,KS : >= 2 features en dérive,ALERTE,S1,1
+9400,MODÈLE,CRITIQUE,"PSI des prédictions >= 0,1",ALERTE,S1,1
+6600,MODÈLE,CRITIQUE,"PSI des prédictions >= 0,1",ALERTE,S1,2
+7000,DONNÉES,AVERTISSEMENT,KS : >= 2 features en dérive,ALERTE,S1,2
+7000,MODÈLE,CRITIQUE,"PSI des prédictions >= 0,1",ALERTE,S1,3
+7000,DONNÉES,AVERTISSEMENT,KS : >= 2 features en dérive,ALERTE,S1,3
+8500,SYSTÈME,CRITIQUE,taux d'erreurs > 1 %,ALERTE,S1,3
+11000,SYSTÈME,CRITIQUE,taux d'erreurs > 1 %,retour à la normale,S1,3
+7000,DONNÉES,AVERTISSEMENT,KS : >= 2 features en dérive,ALERTE,S1,4
+7200,MODÈLE,CRITIQUE,"PSI des prédictions >= 0,1",ALERTE,S1,4
+6800,MODÈLE,CRITIQUE,"PSI des prédictions >= 0,1",ALERTE,S1,5
+7000,DONNÉES,AVERTISSEMENT,KS : >= 2 features en dérive,ALERTE,S1,5
+7000,DONNÉES,AVERTISSEMENT,KS : >= 2 features en dérive,ALERTE,S2,1
+7200,MODÈLE,CRITIQUE,"PSI des prédictions >= 0,1",ALERTE,S2,1
+6400,MODÈLE,CRITIQUE,"PSI des prédictions >= 0,1",ALERTE,S2,2
+7000,DONNÉES,AVERTISSEMENT,KS : >= 2 features en dérive,ALERTE,S2,2
+6600,MODÈLE,CRITIQUE,"PSI des prédictions >= 0,1",ALERTE,S2,3
+7000,DONNÉES,AVERTISSEMENT,KS : >= 2 features en dérive,ALERTE,S2,3
+8500,SYSTÈME,CRITIQUE,taux d'erreurs > 1 %,ALERTE,S2,3
+11000,SYSTÈME,CRITIQUE,taux d'erreurs > 1 %,retour à la normale,S2,3
+7000,DONNÉES,AVERTISSEMENT,KS : >= 2 features en dérive,ALERTE,S2,4
+7200,MODÈLE,CRITIQUE,"PSI des prédictions >= 0,1",ALERTE,S2,4
+7000,DONNÉES,AVERTISSEMENT,KS : >= 2 features en dérive,ALERTE,S2,5
+7400,MODÈLE,CRITIQUE,"PSI des prédictions >= 0,1",ALERTE,S2,5
+6400,MODÈLE,CRITIQUE,"PSI des prédictions >= 0,1",ALERTE,S3,1
+6500,MODÈLE,CRITIQUE,accuracy < 95 % (étiquettes différées),ALERTE,S3,1
+8500,DONNÉES,AVERTISSEMENT,KS : >= 2 features en dérive,ALERTE,S3,1
+6000,MODÈLE,CRITIQUE,"PSI des prédictions >= 0,1",ALERTE,S3,2
+6500,MODÈLE,CRITIQUE,accuracy < 95 % (étiquettes différées),ALERTE,S3,2
+8000,DONNÉES,AVERTISSEMENT,KS : >= 2 features en dérive,ALERTE,S3,2
+6200,MODÈLE,CRITIQUE,"PSI des prédictions >= 0,1",ALERTE,S3,3
+6500,MODÈLE,CRITIQUE,accuracy < 95 % (étiquettes différées),ALERTE,S3,3
+8000,DONNÉES,AVERTISSEMENT,KS : >= 2 features en dérive,ALERTE,S3,3
+8500,SYSTÈME,CRITIQUE,taux d'erreurs > 1 %,ALERTE,S3,3
+11000,SYSTÈME,CRITIQUE,taux d'erreurs > 1 %,retour à la normale,S3,3
+5800,MODÈLE,CRITIQUE,"PSI des prédictions >= 0,1",ALERTE,S3,4
+6500,MODÈLE,CRITIQUE,accuracy < 95 % (étiquettes différées),ALERTE,S3,4
+8000,DONNÉES,AVERTISSEMENT,KS : >= 2 features en dérive,ALERTE,S3,4
+6200,MODÈLE,CRITIQUE,"PSI des prédictions >= 0,1",ALERTE,S3,5
+6500,MODÈLE,CRITIQUE,accuracy < 95 % (étiquettes différées),ALERTE,S3,5
+8500,DONNÉES,AVERTISSEMENT,KS : >= 2 features en dérive,ALERTE,S3,5

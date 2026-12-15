@@ -1,0 +1,8 @@
+{
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "coeurs_logiques": 2,
+  "RAM_Go": 13.6,
+  "GPU": "Tesla T4, 15360 MiB",
+  "scikit-learn": "1.6.1",
+  "cuml": "26.06.00"
+}

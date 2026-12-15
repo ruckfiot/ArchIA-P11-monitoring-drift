@@ -1,0 +1,9 @@
+# Versions de l'exécution de référence (Google Colab, Python 3.13)
+numpy==2.4.6
+pandas==2.2.3
+scipy>=1.14
+scikit-learn==1.6.1
+joblib>=1.4
+psutil>=5.9
+matplotlib>=3.8
+pytest>=8

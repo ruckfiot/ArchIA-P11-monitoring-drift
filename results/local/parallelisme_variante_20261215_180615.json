@@ -1,0 +1,88 @@
+{
+  "modele": "variante",
+  "environnement": {
+    "cpu_model": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "architecture": "x86_64",
+    "coeurs_logiques": 4,
+    "coeurs_physiques": 4,
+    "RAM_Go": 16.87,
+    "GPU": "aucun",
+    "OS": "Linux-6.18.44-fc-v1782-x86_64-with-glibc2.39",
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1"
+  },
+  "mesures": [
+    {
+      "n_jobs": 1,
+      "taille_lot": 1,
+      "temps_lot_ms": 2.44,
+      "ms_par_requete": 2.4402,
+      "debit_req_s": 410
+    },
+    {
+      "n_jobs": 1,
+      "taille_lot": 10,
+      "temps_lot_ms": 2.469,
+      "ms_par_requete": 0.2469,
+      "debit_req_s": 4051
+    },
+    {
+      "n_jobs": 1,
+      "taille_lot": 100,
+      "temps_lot_ms": 2.771,
+      "ms_par_requete": 0.0277,
+      "debit_req_s": 36084
+    },
+    {
+      "n_jobs": 1,
+      "taille_lot": 1000,
+      "temps_lot_ms": 4.446,
+      "ms_par_requete": 0.0044,
+      "debit_req_s": 224944
+    },
+    {
+      "n_jobs": 1,
+      "taille_lot": 10000,
+      "temps_lot_ms": 20.943,
+      "ms_par_requete": 0.0021,
+      "debit_req_s": 477477
+    },
+    {
+      "n_jobs": "tous les cœurs",
+      "taille_lot": 1,
+      "temps_lot_ms": 15.478,
+      "ms_par_requete": 15.4783,
+      "debit_req_s": 65
+    },
+    {
+      "n_jobs": "tous les cœurs",
+      "taille_lot": 10,
+      "temps_lot_ms": 15.323,
+      "ms_par_requete": 1.5323,
+      "debit_req_s": 653
+    },
+    {
+      "n_jobs": "tous les cœurs",
+      "taille_lot": 100,
+      "temps_lot_ms": 15.954,
+      "ms_par_requete": 0.1595,
+      "debit_req_s": 6268
+    },
+    {
+      "n_jobs": "tous les cœurs",
+      "taille_lot": 1000,
+      "temps_lot_ms": 15.485,
+      "ms_par_requete": 0.0155,
+      "debit_req_s": 64577
+    },
+    {
+      "n_jobs": "tous les cœurs",
+      "taille_lot": 10000,
+      "temps_lot_ms": 24.515,
+      "ms_par_requete": 0.0025,
+      "debit_req_s": 407914
+    }
+  ]
+}

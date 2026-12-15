@@ -1,0 +1,8 @@
+{
+  "name": "variante",
+  "description": "Variante retenue (notebook 5) : 20 arbres, profondeur illimitée",
+  "n_estimators": 20,
+  "max_depth": null,
+  "seed": 42,
+  "validation_size": 0.2
+}

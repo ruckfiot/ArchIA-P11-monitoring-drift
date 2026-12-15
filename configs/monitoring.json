@@ -1,0 +1,15 @@
+{
+  "n_requetes": 15000,
+  "debut_derive": 5000,
+  "fin_montee": 10000,
+  "taux_requetes_malformees": 0.005,
+  "alpha_ks": 0.05,
+  "regles": [
+    {"niveau": "SYSTÈME", "gravite": "CRITIQUE", "libelle": "latence p95 > 10 ms", "indicateur": "lat_p95_ms", "operateur": ">", "seuil": 10, "persistance": 2, "fenetre": 500},
+    {"niveau": "SYSTÈME", "gravite": "CRITIQUE", "libelle": "taux d'erreurs > 1 %", "indicateur": "error_rate_pct", "operateur": ">", "seuil": 1, "persistance": 2, "fenetre": 500},
+    {"niveau": "DONNÉES", "gravite": "AVERTISSEMENT", "libelle": "KS : >= 2 features en dérive", "indicateur": "ks_share", "operateur": ">=", "seuil": 0.05, "persistance": 2, "fenetre": 500},
+    {"niveau": "MODÈLE", "gravite": "CRITIQUE", "libelle": "PSI des prédictions >= 0,1", "indicateur": "pred_psi", "operateur": ">=", "seuil": 0.10, "persistance": 2, "fenetre": 200},
+    {"niveau": "MODÈLE", "gravite": "CRITIQUE", "libelle": "accuracy < 95 % (étiquettes différées)", "indicateur": "accuracy_pct", "operateur": "<", "seuil": 95, "persistance": 1, "fenetre": 500}
+  ],
+  "hysteresis_fenetres": 5
+}

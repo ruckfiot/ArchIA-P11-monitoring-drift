@@ -1,0 +1,14 @@
+{
+  "type": "RandomForestClassifier (scikit-learn)",
+  "n_arbres": 100,
+  "features_en_entree": 41,
+  "features_apres_one_hot": 121,
+  "noeuds_total": 105622,
+  "noeuds_par_arbre_moyen": 1056.2,
+  "profondeur_max": 43,
+  "profondeur_moyenne_parcourue": 11.4,
+  "comparaisons_par_prediction": 1144,
+  "taille_serialisee_Mo": 8.5,
+  "taille_fichier_joblib_Mo": 8.49,
+  "format_numerique": "seuils des n\u0153uds en float64, entr\u00e9es converties en float32 en interne, probabilit\u00e9s en float64"
+}

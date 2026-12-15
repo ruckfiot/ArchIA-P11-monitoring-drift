@@ -1,0 +1,13 @@
+modèle,scénario,graine,alerte à la requête,délai après début de dérive
+baseline,S0_sans_derive,1,,
+baseline,S0_sans_derive,2,,
+baseline,S0_sans_derive,3,,
+baseline,S3_derive_naturelle,1,6400.0,1400.0
+baseline,S3_derive_naturelle,2,6000.0,1000.0
+baseline,S3_derive_naturelle,3,6200.0,1200.0
+optimisée,S0_sans_derive,1,,
+optimisée,S0_sans_derive,2,,
+optimisée,S0_sans_derive,3,,
+optimisée,S3_derive_naturelle,1,6400.0,1400.0
+optimisée,S3_derive_naturelle,2,6000.0,1000.0
+optimisée,S3_derive_naturelle,3,6200.0,1200.0

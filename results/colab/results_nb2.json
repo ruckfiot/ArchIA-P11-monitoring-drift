@@ -1,0 +1,89 @@
+{
+  "window": 500,
+  "error_injection_rate": 0.005,
+  "benchmark_latence": [
+    {
+      "configuration": "A. Mod\u00e8le seul",
+      "p50_ms": 7.479329499983578,
+      "p50_std": 0.08923850864421169,
+      "p95_ms": 8.216232190065966,
+      "p95_std": 0.03077602637150402,
+      "debit_req_s": 132.56013613995168
+    },
+    {
+      "configuration": "B. Service sans monitoring",
+      "p50_ms": 8.272461900014605,
+      "p50_std": 0.12732651054890892,
+      "p95_ms": 9.156066189875673,
+      "p95_std": 0.1963438411622634,
+      "debit_req_s": 119.97628620721551
+    },
+    {
+      "configuration": "C. Service avec monitoring",
+      "p50_ms": 8.169799599954786,
+      "p50_std": 0.07369731550755633,
+      "p95_ms": 8.96738830985214,
+      "p95_std": 0.06224962786637257,
+      "debit_req_s": 121.12342149400008
+    }
+  ],
+  "surcout_monitoring_pct": -1.24,
+  "decomposition_latence_ms": {
+    "validation + mise en DataFrame": 0.7246,
+    "inf\u00e9rence Random Forest": 7.6598,
+    "log + reste": 0.0097
+  },
+  "log_ko_par_entree": {
+    "avec_entrees": 1.156,
+    "sans_entrees": 0.266
+  },
+  "flux_reference_moyennes": {
+    "window": 9.5,
+    "lat_p50_ms": 8.2852,
+    "lat_p95_ms": 9.2345,
+    "error_rate_pct": 0.56,
+    "mean_src_bytes": 146480.684,
+    "mean_duration": 258.0502,
+    "mean_count": 84.0885,
+    "pct_attack_pred": 46.3687,
+    "mean_confidence": 0.997,
+    "pct_low_conf": 0.0905,
+    "accuracy_pct": 99.8994,
+    "wall_s": 4.1933,
+    "cpu_pct": 99.995,
+    "rss_Mo": 325.9042,
+    "throughput_req_s": 119.2662
+  },
+  "apercu_derive": {
+    "avant (r\u00e9f.)": {
+      "lat_p50_ms": 8.2768,
+      "lat_p95_ms": 9.2019,
+      "error_rate_pct": 0.56,
+      "mean_src_bytes": 11007.9183,
+      "mean_duration": 243.1395,
+      "mean_count": 84.9405,
+      "pct_attack_pred": 47.7061,
+      "mean_confidence": 0.9967,
+      "pct_low_conf": 0.1006,
+      "accuracy_pct": 99.9196,
+      "cpu_pct": 100.0,
+      "rss_Mo": 363.7744,
+      "throughput_req_s": 119.4675
+    },
+    "apr\u00e8s (test)": {
+      "lat_p50_ms": 8.261,
+      "lat_p95_ms": 9.1237,
+      "error_rate_pct": 0.5,
+      "mean_src_bytes": 18898.3388,
+      "mean_duration": 230.1088,
+      "mean_count": 80.4583,
+      "pct_attack_pred": 35.9018,
+      "mean_confidence": 0.9361,
+      "pct_low_conf": 4.7432,
+      "accuracy_pct": 78.0316,
+      "cpu_pct": 100.02,
+      "rss_Mo": 372.4698,
+      "throughput_req_s": 119.9738
+    }
+  }
+}

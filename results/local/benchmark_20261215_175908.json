@@ -1,0 +1,88 @@
+{
+  "date": "20261215_175908",
+  "protocole": {
+    "requetes": 500,
+    "repetitions": 3,
+    "echauffement": 20,
+    "threads_inference": 1
+  },
+  "environnement": {
+    "cpu_model": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "architecture": "x86_64",
+    "coeurs_logiques": 4,
+    "coeurs_physiques": 4,
+    "RAM_Go": 16.87,
+    "GPU": "aucun",
+    "OS": "Linux-6.18.44-fc-v1782-x86_64-with-glibc2.39",
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1"
+  },
+  "latence": [
+    {
+      "config": "baseline | modèle seul",
+      "p50_ms": 4.472,
+      "p50_std": 0.169,
+      "p95_ms": 5.814,
+      "p95_std": 0.721,
+      "debit_unitaire_req_s": 211.1
+    },
+    {
+      "config": "baseline | service avec monitoring",
+      "p50_ms": 5.008,
+      "p50_std": 0.018,
+      "p95_ms": 5.971,
+      "p95_std": 0.176,
+      "debit_unitaire_req_s": 194.7
+    },
+    {
+      "config": "baseline | service sans monitoring",
+      "p50_ms": 5.038,
+      "p50_std": 0.054,
+      "p95_ms": 6.053,
+      "p95_std": 0.331,
+      "debit_unitaire_req_s": 191.9
+    },
+    {
+      "config": "variante | modèle seul",
+      "p50_ms": 2.471,
+      "p50_std": 0.041,
+      "p95_ms": 3.107,
+      "p95_std": 0.344,
+      "debit_unitaire_req_s": 392.6
+    },
+    {
+      "config": "variante | service avec monitoring",
+      "p50_ms": 3.403,
+      "p50_std": 0.714,
+      "p95_ms": 3.937,
+      "p95_std": 0.431,
+      "debit_unitaire_req_s": 288.4
+    },
+    {
+      "config": "variante | service sans monitoring",
+      "p50_ms": 3.016,
+      "p50_std": 0.013,
+      "p95_ms": 4.115,
+      "p95_std": 0.819,
+      "debit_unitaire_req_s": 310.4
+    }
+  ],
+  "modeles": {
+    "baseline": {
+      "accuracy_val_pct": 99.905,
+      "accuracy_test_pct": 77.111,
+      "debit_lot1000_req_s": 60570,
+      "taille_Mo": 8.497
+    },
+    "variante": {
+      "accuracy_val_pct": 99.889,
+      "accuracy_test_pct": 76.26,
+      "debit_lot1000_req_s": 145444,
+      "taille_Mo": 1.754
+    }
+  },
+  "memoire_pic_processus_Mio": 337.3,
+  "memoire_perimetre": "RSS pic du processus Python complet (données + 2 modèles + service), ru_maxrss"
+}

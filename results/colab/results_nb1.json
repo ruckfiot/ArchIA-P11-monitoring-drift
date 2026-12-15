@@ -1,0 +1,48 @@
+{
+  "train_time_s": 3.162,
+  "accuracy_val": 0.999,
+  "accuracy_test_drift": 0.7711,
+  "latence_ms": {
+    "moyenne": 8.366,
+    "p50": 8.047,
+    "p95": 10.361,
+    "p99": 11.239
+  },
+  "batch": {
+    "1": {
+      "temps_lot_ms": 8.196750800016162,
+      "debit_req_s": 121.99956109413846
+    },
+    "10": {
+      "temps_lot_ms": 9.01818600000297,
+      "debit_req_s": 1108.87045354761
+    },
+    "100": {
+      "temps_lot_ms": 11.742450999986431,
+      "debit_req_s": 8516.109626526484
+    },
+    "1000": {
+      "temps_lot_ms": 21.15914440000779,
+      "debit_req_s": 47260.89018985247
+    }
+  },
+  "attaques_inconnues": [
+    "apache2",
+    "httptunnel",
+    "mailbomb",
+    "mscan",
+    "named",
+    "processtable",
+    "ps",
+    "saint",
+    "sendmail",
+    "snmpgetattack",
+    "snmpguess",
+    "sqlattack",
+    "udpstorm",
+    "worm",
+    "xlock",
+    "xsnoop",
+    "xterm"
+  ]
+}

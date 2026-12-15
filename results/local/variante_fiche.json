@@ -1,0 +1,21 @@
+{
+  "config": {
+    "name": "variante",
+    "description": "Variante retenue (notebook 5) : 20 arbres, profondeur illimitée",
+    "n_estimators": 20,
+    "max_depth": null,
+    "seed": 42,
+    "validation_size": 0.2
+  },
+  "entrainement_s": 0.583,
+  "n_arbres": 20,
+  "profondeur_max_reglee": null,
+  "profondeur_max_observee": 42,
+  "noeuds": 21746,
+  "features_apres_encodage": 121,
+  "comparaisons_par_prediction": 216.4,
+  "taille_serialisee_Mo": 1.753,
+  "format": "pickle/joblib scikit-learn ; seuils float64, entrées float32",
+  "accuracy_val_pct": 99.889,
+  "accuracy_test_pct": 76.26
+}

@@ -1,0 +1,13 @@
+# données téléchargées, modèles entraînés et logs : régénérés par les scripts
+data/*
+!data/README.md
+models/*
+!models/README.md
+logs/*
+!logs/README.md
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store

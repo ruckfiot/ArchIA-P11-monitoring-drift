@@ -1,0 +1,54 @@
+{
+  "window": 500,
+  "n_requetes": 15000,
+  "debut_derive": 5000,
+  "fin_montee": 10000,
+  "alpha_ks_bonferroni": 0.0013157894736842105,
+  "indicateurs_retenus": {
+    "donnees": "ks_share",
+    "donnees_variante": "psi_share_025",
+    "modele": "pred_psi"
+  },
+  "choix_indicateurs": {
+    "max sans d\u00e9rive (S0)": {
+      "ks_share": 0.0,
+      "ks_max_stat": 0.0823,
+      "psi_mean": 0.0109,
+      "psi_max": 0.2557,
+      "psi_share_025": 0.0244,
+      "pred_psi": 0.0357
+    },
+    "S1 d\u00e9rive compl\u00e8te (moy.)": {
+      "ks_share": 0.1053,
+      "ks_max_stat": 0.3012,
+      "psi_mean": 0.0874,
+      "psi_max": 1.8529,
+      "psi_share_025": 0.0732,
+      "pred_psi": 0.1349
+    },
+    "S2 d\u00e9rive compl\u00e8te (moy.)": {
+      "ks_share": 0.4868,
+      "ks_max_stat": 0.3805,
+      "psi_mean": 0.1747,
+      "psi_max": 0.8431,
+      "psi_share_025": 0.3171,
+      "pred_psi": 1.0814
+    },
+    "S3 d\u00e9rive compl\u00e8te (moy.)": {
+      "ks_share": 0.4079,
+      "ks_max_stat": 0.2245,
+      "psi_mean": 0.0539,
+      "psi_max": 0.6717,
+      "psi_share_025": 0.0537,
+      "pred_psi": 0.8228
+    },
+    "rapport signal / bruit (S3)": {
+      "ks_share": NaN,
+      "ks_max_stat": 2.7269,
+      "psi_mean": 4.9431,
+      "psi_max": 2.6274,
+      "psi_share_025": 2.2,
+      "pred_psi": 23.0773
+    }
+  }
+}

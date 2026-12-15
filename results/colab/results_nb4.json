@@ -1,0 +1,226 @@
+{
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "windows": [
+    200,
+    500,
+    1000
+  ],
+  "rules": {
+    "KS donn\u00e9es": [
+      "ks_share",
+      0.05
+    ],
+    "PSI donn\u00e9es": [
+      "psi_share_025",
+      0.05
+    ],
+    "PSI pr\u00e9dictions": [
+      "pred_psi",
+      0.1
+    ]
+  },
+  "tableau_persistance_2": [
+    {
+      "indicateur": "KS donn\u00e9es",
+      "fen\u00eatre": 200,
+      "persistance": 2,
+      "d\u00e9lai S1 (req.)": 2200.0,
+      "d\u00e9lai S2 (req.)": 2200.0,
+      "d\u00e9lai S3 (req.)": 3600.0,
+      "d\u00e9lai S3 (fen\u00eatres)": 18.0,
+      "% flux d\u00e9tect\u00e9s": 100.0,
+      "fausses alertes /20": 0.0,
+      "co\u00fbt ms/fen\u00eatre": 45.09635761199843
+    },
+    {
+      "indicateur": "KS donn\u00e9es",
+      "fen\u00eatre": 500,
+      "persistance": 2,
+      "d\u00e9lai S1 (req.)": 2000.0,
+      "d\u00e9lai S2 (req.)": 2000.0,
+      "d\u00e9lai S3 (req.)": 3000.0,
+      "d\u00e9lai S3 (fen\u00eatres)": 6.0,
+      "% flux d\u00e9tect\u00e9s": 100.0,
+      "fausses alertes /20": 0.0,
+      "co\u00fbt ms/fen\u00eatre": 49.738645801664916
+    },
+    {
+      "indicateur": "KS donn\u00e9es",
+      "fen\u00eatre": 1000,
+      "persistance": 2,
+      "d\u00e9lai S1 (req.)": 3000.0,
+      "d\u00e9lai S2 (req.)": 3000.0,
+      "d\u00e9lai S3 (req.)": 4000.0,
+      "d\u00e9lai S3 (fen\u00eatres)": 4.0,
+      "% flux d\u00e9tect\u00e9s": 100.0,
+      "fausses alertes /20": 0.0,
+      "co\u00fbt ms/fen\u00eatre": 56.0232782133365
+    },
+    {
+      "indicateur": "PSI donn\u00e9es",
+      "fen\u00eatre": 200,
+      "persistance": 2,
+      "d\u00e9lai S1 (req.)": 2800.0,
+      "d\u00e9lai S2 (req.)": 3400.0,
+      "d\u00e9lai S3 (req.)": 6100.0,
+      "d\u00e9lai S3 (fen\u00eatres)": 30.5,
+      "% flux d\u00e9tect\u00e9s": 80.0,
+      "fausses alertes /20": 0.0,
+      "co\u00fbt ms/fen\u00eatre": 45.09635761199843
+    },
+    {
+      "indicateur": "PSI donn\u00e9es",
+      "fen\u00eatre": 500,
+      "persistance": 2,
+      "d\u00e9lai S1 (req.)": 5000.0,
+      "d\u00e9lai S2 (req.)": 4500.0,
+      "d\u00e9lai S3 (req.)": NaN,
+      "d\u00e9lai S3 (fen\u00eatres)": NaN,
+      "% flux d\u00e9tect\u00e9s": 66.66666666666666,
+      "fausses alertes /20": 0.0,
+      "co\u00fbt ms/fen\u00eatre": 49.738645801664916
+    },
+    {
+      "indicateur": "PSI donn\u00e9es",
+      "fen\u00eatre": 1000,
+      "persistance": 2,
+      "d\u00e9lai S1 (req.)": 6000.0,
+      "d\u00e9lai S2 (req.)": 5000.0,
+      "d\u00e9lai S3 (req.)": NaN,
+      "d\u00e9lai S3 (fen\u00eatres)": NaN,
+      "% flux d\u00e9tect\u00e9s": 66.66666666666666,
+      "fausses alertes /20": 0.0,
+      "co\u00fbt ms/fen\u00eatre": 56.0232782133365
+    },
+    {
+      "indicateur": "PSI pr\u00e9dictions",
+      "fen\u00eatre": 200,
+      "persistance": 2,
+      "d\u00e9lai S1 (req.)": 2600.0,
+      "d\u00e9lai S2 (req.)": 2200.0,
+      "d\u00e9lai S3 (req.)": 1200.0,
+      "d\u00e9lai S3 (fen\u00eatres)": 6.0,
+      "% flux d\u00e9tect\u00e9s": 100.0,
+      "fausses alertes /20": 0.0,
+      "co\u00fbt ms/fen\u00eatre": 45.09635761199843
+    },
+    {
+      "indicateur": "PSI pr\u00e9dictions",
+      "fen\u00eatre": 500,
+      "persistance": 2,
+      "d\u00e9lai S1 (req.)": 3500.0,
+      "d\u00e9lai S2 (req.)": 2500.0,
+      "d\u00e9lai S3 (req.)": 2000.0,
+      "d\u00e9lai S3 (fen\u00eatres)": 4.0,
+      "% flux d\u00e9tect\u00e9s": 100.0,
+      "fausses alertes /20": 0.0,
+      "co\u00fbt ms/fen\u00eatre": 49.738645801664916
+    },
+    {
+      "indicateur": "PSI pr\u00e9dictions",
+      "fen\u00eatre": 1000,
+      "persistance": 2,
+      "d\u00e9lai S1 (req.)": 6000.0,
+      "d\u00e9lai S2 (req.)": 4000.0,
+      "d\u00e9lai S3 (req.)": 3000.0,
+      "d\u00e9lai S3 (fen\u00eatres)": 3.0,
+      "% flux d\u00e9tect\u00e9s": 100.0,
+      "fausses alertes /20": 0.0,
+      "co\u00fbt ms/fen\u00eatre": 56.0232782133365
+    }
+  ],
+  "journal_alertes": [
+    {
+      "requ\u00eate": 6500,
+      "niveau": "DONN\u00c9ES",
+      "gravit\u00e9": "AVERTISSEMENT",
+      "r\u00e8gle": "KS : \u2265 2 features en d\u00e9rive",
+      "\u00e9v\u00e9nement": "ALERTE",
+      "retard apr\u00e8s d\u00e9but de d\u00e9rive": 1500,
+      "scenario": "S1_decalage_features"
+    },
+    {
+      "requ\u00eate": 6600,
+      "niveau": "MOD\u00c8LE",
+      "gravit\u00e9": "CRITIQUE",
+      "r\u00e8gle": "PSI des pr\u00e9dictions \u2265 0,1",
+      "\u00e9v\u00e9nement": "ALERTE",
+      "retard apr\u00e8s d\u00e9but de d\u00e9rive": 1600,
+      "scenario": "S1_decalage_features"
+    },
+    {
+      "requ\u00eate": 7000,
+      "niveau": "MOD\u00c8LE",
+      "gravit\u00e9": "CRITIQUE",
+      "r\u00e8gle": "PSI des pr\u00e9dictions \u2265 0,1",
+      "\u00e9v\u00e9nement": "ALERTE",
+      "retard apr\u00e8s d\u00e9but de d\u00e9rive": 2000,
+      "scenario": "S2_proportion_attaques"
+    },
+    {
+      "requ\u00eate": 7000,
+      "niveau": "DONN\u00c9ES",
+      "gravit\u00e9": "AVERTISSEMENT",
+      "r\u00e8gle": "KS : \u2265 2 features en d\u00e9rive",
+      "\u00e9v\u00e9nement": "ALERTE",
+      "retard apr\u00e8s d\u00e9but de d\u00e9rive": 2000,
+      "scenario": "S2_proportion_attaques"
+    },
+    {
+      "requ\u00eate": 6400,
+      "niveau": "MOD\u00c8LE",
+      "gravit\u00e9": "CRITIQUE",
+      "r\u00e8gle": "PSI des pr\u00e9dictions \u2265 0,1",
+      "\u00e9v\u00e9nement": "ALERTE",
+      "retard apr\u00e8s d\u00e9but de d\u00e9rive": 1400,
+      "scenario": "S3_derive_naturelle"
+    },
+    {
+      "requ\u00eate": 6500,
+      "niveau": "MOD\u00c8LE",
+      "gravit\u00e9": "CRITIQUE",
+      "r\u00e8gle": "accuracy < 95 % (\u00e9tiquettes diff\u00e9r\u00e9es)",
+      "\u00e9v\u00e9nement": "ALERTE",
+      "retard apr\u00e8s d\u00e9but de d\u00e9rive": 1500,
+      "scenario": "S3_derive_naturelle"
+    },
+    {
+      "requ\u00eate": 8000,
+      "niveau": "DONN\u00c9ES",
+      "gravit\u00e9": "AVERTISSEMENT",
+      "r\u00e8gle": "KS : \u2265 2 features en d\u00e9rive",
+      "\u00e9v\u00e9nement": "ALERTE",
+      "retard apr\u00e8s d\u00e9but de d\u00e9rive": 3000,
+      "scenario": "S3_derive_naturelle"
+    }
+  ],
+  "cout_calcul": [
+    {
+      "window": 200,
+      "mean": 45.0964,
+      "std": 0.6753,
+      "ms_amorti_par_requete": 0.2255,
+      "% de la latence d_une requ\u00eate": 2.7257
+    },
+    {
+      "window": 500,
+      "mean": 49.7386,
+      "std": 1.3187,
+      "ms_amorti_par_requete": 0.0995,
+      "% de la latence d_une requ\u00eate": 1.2025
+    },
+    {
+      "window": 1000,
+      "mean": 56.0233,
+      "std": 2.2034,
+      "ms_amorti_par_requete": 0.056,
+      "% de la latence d_une requ\u00eate": 0.6772
+    }
+  ]
+}

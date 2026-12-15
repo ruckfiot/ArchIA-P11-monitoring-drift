@@ -1,0 +1,234 @@
+{
+  "env": {
+    "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "coeurs_logiques": 2,
+    "RAM_Go": 13.6,
+    "GPU": "Tesla T4, 15360 MiB",
+    "scikit-learn": "1.6.1",
+    "cuml": "26.06.00"
+  },
+  "entrainement": [
+    {
+      "config": "10 arbres, prof. 20 (retenu)",
+      "mat\u00e9riel": "CPU (scikit-learn)",
+      "entrainement_s": 1.0676395870000306,
+      "acc_val_pct": 99.87299067275252,
+      "acc_test_pct": 77.27998580553584
+    },
+    {
+      "config": "10 arbres, prof. 20 (retenu)",
+      "mat\u00e9riel": "GPU (Tesla T4, cuML)",
+      "entrainement_s": 0.7508024370000044,
+      "acc_val_pct": 99.8094860091288,
+      "acc_test_pct": 75.6875443577005
+    },
+    {
+      "config": "100 arbres, prof. 20",
+      "mat\u00e9riel": "CPU (scikit-learn)",
+      "entrainement_s": 6.286424433999969,
+      "acc_val_pct": 99.88886683865846,
+      "acc_test_pct": 77.64815471965933
+    },
+    {
+      "config": "100 arbres, prof. 20",
+      "mat\u00e9riel": "GPU (Tesla T4, cuML)",
+      "entrainement_s": 1.0512021209999602,
+      "acc_val_pct": 99.8571145068466,
+      "acc_test_pct": 76.46380411639461
+    }
+  ],
+  "inference": [
+    {
+      "config": "10 arbres, prof. 20 (retenu)",
+      "mat\u00e9riel": "CPU",
+      "taille_lot": 1,
+      "temps_ms": 1.5524690000177088,
+      "ms_par_requete": 1.5524690000177088,
+      "debit_req_s": 644.1352452052782
+    },
+    {
+      "config": "10 arbres, prof. 20 (retenu)",
+      "mat\u00e9riel": "CPU",
+      "taille_lot": 10,
+      "temps_ms": 1.5230060000135381,
+      "ms_par_requete": 0.15230060000135381,
+      "debit_req_s": 6565.962313944337
+    },
+    {
+      "config": "10 arbres, prof. 20 (retenu)",
+      "mat\u00e9riel": "CPU",
+      "taille_lot": 100,
+      "temps_ms": 1.7494144999830041,
+      "ms_par_requete": 0.01749414499983004,
+      "debit_req_s": 57161.98190935968
+    },
+    {
+      "config": "10 arbres, prof. 20 (retenu)",
+      "mat\u00e9riel": "CPU",
+      "taille_lot": 1000,
+      "temps_ms": 2.6179599999807124,
+      "ms_par_requete": 0.0026179599999807124,
+      "debit_req_s": 381976.8063711315
+    },
+    {
+      "config": "10 arbres, prof. 20 (retenu)",
+      "mat\u00e9riel": "CPU",
+      "taille_lot": 10000,
+      "temps_ms": 10.001014000010855,
+      "ms_par_requete": 0.0010001014000010854,
+      "debit_req_s": 999898.6102798323
+    },
+    {
+      "config": "10 arbres, prof. 20 (retenu)",
+      "mat\u00e9riel": "CPU",
+      "taille_lot": 25000,
+      "temps_ms": 22.80244300004597,
+      "ms_par_requete": 0.0009120977200018387,
+      "debit_req_s": 1096373.7525821072
+    },
+    {
+      "config": "10 arbres, prof. 20 (retenu)",
+      "mat\u00e9riel": "GPU",
+      "taille_lot": 1,
+      "temps_ms": 0.7388794999769743,
+      "ms_par_requete": 0.7388794999769743,
+      "debit_req_s": 1353.400656035474
+    },
+    {
+      "config": "10 arbres, prof. 20 (retenu)",
+      "mat\u00e9riel": "GPU",
+      "taille_lot": 10,
+      "temps_ms": 0.8287320000022191,
+      "ms_par_requete": 0.08287320000022191,
+      "debit_req_s": 12066.627088097506
+    },
+    {
+      "config": "10 arbres, prof. 20 (retenu)",
+      "mat\u00e9riel": "GPU",
+      "taille_lot": 100,
+      "temps_ms": 0.755655499972363,
+      "ms_par_requete": 0.00755655499972363,
+      "debit_req_s": 132335.43592769105
+    },
+    {
+      "config": "10 arbres, prof. 20 (retenu)",
+      "mat\u00e9riel": "GPU",
+      "taille_lot": 1000,
+      "temps_ms": 0.827189999967004,
+      "ms_par_requete": 0.000827189999967004,
+      "debit_req_s": 1208912.1000494314
+    },
+    {
+      "config": "10 arbres, prof. 20 (retenu)",
+      "mat\u00e9riel": "GPU",
+      "taille_lot": 10000,
+      "temps_ms": 2.736652999999478,
+      "ms_par_requete": 0.0002736652999999478,
+      "debit_req_s": 3654098.638008511
+    },
+    {
+      "config": "10 arbres, prof. 20 (retenu)",
+      "mat\u00e9riel": "GPU",
+      "taille_lot": 25000,
+      "temps_ms": 5.436580000036884,
+      "ms_par_requete": 0.00021746320000147533,
+      "debit_req_s": 4598479.190930767
+    },
+    {
+      "config": "100 arbres, prof. 20",
+      "mat\u00e9riel": "CPU",
+      "taille_lot": 1,
+      "temps_ms": 8.56703150000726,
+      "ms_par_requete": 8.56703150000726,
+      "debit_req_s": 116.72654641215601
+    },
+    {
+      "config": "100 arbres, prof. 20",
+      "mat\u00e9riel": "CPU",
+      "taille_lot": 10,
+      "temps_ms": 9.55884449996347,
+      "ms_par_requete": 0.955884449996347,
+      "debit_req_s": 1046.1515510622874
+    },
+    {
+      "config": "100 arbres, prof. 20",
+      "mat\u00e9riel": "CPU",
+      "taille_lot": 100,
+      "temps_ms": 11.062420000001794,
+      "ms_par_requete": 0.11062420000001794,
+      "debit_req_s": 9039.613393812908
+    },
+    {
+      "config": "100 arbres, prof. 20",
+      "mat\u00e9riel": "CPU",
+      "taille_lot": 1000,
+      "temps_ms": 21.728309999986095,
+      "ms_par_requete": 0.021728309999986095,
+      "debit_req_s": 46022.90744197961
+    },
+    {
+      "config": "100 arbres, prof. 20",
+      "mat\u00e9riel": "CPU",
+      "taille_lot": 10000,
+      "temps_ms": 98.62253999995119,
+      "ms_par_requete": 0.00986225399999512,
+      "debit_req_s": 101396.6989696772
+    },
+    {
+      "config": "100 arbres, prof. 20",
+      "mat\u00e9riel": "CPU",
+      "taille_lot": 25000,
+      "temps_ms": 225.61283200002435,
+      "ms_par_requete": 0.009024513280000973,
+      "debit_req_s": 110809.30006675019
+    },
+    {
+      "config": "100 arbres, prof. 20",
+      "mat\u00e9riel": "GPU",
+      "taille_lot": 1,
+      "temps_ms": 0.6753989999879195,
+      "ms_par_requete": 0.6753989999879195,
+      "debit_req_s": 1480.606278685468
+    },
+    {
+      "config": "100 arbres, prof. 20",
+      "mat\u00e9riel": "GPU",
+      "taille_lot": 10,
+      "temps_ms": 0.7609959999683724,
+      "ms_par_requete": 0.07609959999683724,
+      "debit_req_s": 13140.673538909019
+    },
+    {
+      "config": "100 arbres, prof. 20",
+      "mat\u00e9riel": "GPU",
+      "taille_lot": 100,
+      "temps_ms": 1.0075915000129498,
+      "ms_par_requete": 0.010075915000129498,
+      "debit_req_s": 99246.56966510216
+    },
+    {
+      "config": "100 arbres, prof. 20",
+      "mat\u00e9riel": "GPU",
+      "taille_lot": 1000,
+      "temps_ms": 0.9448399999882895,
+      "ms_par_requete": 0.0009448399999882895,
+      "debit_req_s": 1058380.2548710832
+    },
+    {
+      "config": "100 arbres, prof. 20",
+      "mat\u00e9riel": "GPU",
+      "taille_lot": 10000,
+      "temps_ms": 3.7795299999743293,
+      "ms_par_requete": 0.0003779529999974329,
+      "debit_req_s": 2645831.6245850464
+    },
+    {
+      "config": "100 arbres, prof. 20",
+      "mat\u00e9riel": "GPU",
+      "taille_lot": 25000,
+      "temps_ms": 8.520783000051324,
+      "ms_par_requete": 0.00034083132000205295,
+      "debit_req_s": 2934002.6614748216
+    }
+  ]
+}

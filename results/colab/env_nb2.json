@@ -1,0 +1,9 @@
+{
+  "cpu_model": "AMD EPYC 7B12",
+  "coeurs_logiques": 8,
+  "coeurs_physiques": 4,
+  "RAM_Go": 54.75,
+  "GPU": "aucun",
+  "python": "3.13.18",
+  "scikit-learn": "1.6.1"
+}
